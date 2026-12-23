@@ -1,7 +1,7 @@
 on: workflow_dispatch
 
 jobs:
-  check-connectivity:
+  check-container_status:
     runs-on: self-hosted
     steps:
       - uses: actions/checkout@v4
